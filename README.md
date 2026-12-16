@@ -45,15 +45,22 @@ This is an educational research prototype. Image/PDF digitization is experimenta
 
 ## System workflow
 
-```mermaid
-flowchart TD
- A[ECG recording] --> B[Signal filtering]
- B --> C[R-peak detection]
- C --> D[Heartbeat segmentation]
- D --> E[Feature extraction]
- E --> F[Logistic regression pipeline]
- F --> G[Beat classification and explanations]
- G --> H[FastAPI and Next.js dashboard]
+```text
+ECG Recording
+      |
+Signal Filtering
+      |
+R-Peak Detection
+      |
+Heartbeat Segmentation
+      |
+Feature Extraction
+      |
+Logistic Regression Model
+      |
+Classification and Explainable AI
+      |
+FastAPI + Next.js Dashboard
 ```
 
 The model uses 17 morphology and timing features. The development and test sets are separated by patient groups to reduce leakage. The four output categories are N (normal-type), S (supraventricular ectopic), V (ventricular ectopic) and F (fusion).

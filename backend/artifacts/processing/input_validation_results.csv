@@ -1,0 +1,7 @@
+Test,Status,Message
+Empty ECG,PASS,At least 10 seconds of ECG is required.
+Short ECG,PASS,At least 10 seconds of ECG is required.
+Wrong Sampling Frequency,PASS,Sampling frequency must be 360 Hz.
+Flat ECG,PASS,ECG signal is flat or unusable.
+Missing Values,PASS,ECG contains invalid numerical values.
+Multiple Leads,PASS,A single ECG lead is required.

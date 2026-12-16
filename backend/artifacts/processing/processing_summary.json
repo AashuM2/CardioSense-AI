@@ -1,0 +1,18 @@
+{
+    "record_id": "100",
+    "sampling_frequency": 360,
+    "detected_heartbeats": 2270,
+    "classified_heartbeats": 2268,
+    "feature_consistency": true,
+    "prediction_agreement": 1.0,
+    "probability_consistency": true,
+    "processing_time_seconds": 5.129651408999052,
+    "class_distribution": {
+        "N": 2244,
+        "S": 24,
+        "V": 0,
+        "F": 0
+    },
+    "input_validation_passed": true,
+    "clinical_use": false
+}

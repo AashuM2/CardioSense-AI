@@ -1,0 +1,181 @@
+{
+  "saved_model": {
+    "status": "PASS",
+    "result": 4
+  },
+  "demo_regression": {
+    "status": "PASS",
+    "result": {
+      "103": [
+        70,
+        68,
+        [
+          68,
+          0,
+          0,
+          0
+        ]
+      ],
+      "106": [
+        67,
+        65,
+        [
+          65,
+          0,
+          0,
+          0
+        ]
+      ],
+      "228": [
+        75,
+        73,
+        [
+          28,
+          31,
+          14,
+          0
+        ]
+      ]
+    }
+  },
+  "invalid_inputs": {
+    "status": "PASS",
+    "result": 4
+  },
+  "external_execution": {
+    "status": "PASS",
+    "result": {
+      "dataset": "INCART, standard II (not MLII), resampled; exploratory external test",
+      "records": [
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I05",
+        "I06",
+        "I07",
+        "I08",
+        "I09",
+        "I10",
+        "I11",
+        "I12",
+        "I13",
+        "I14",
+        "I15",
+        "I16",
+        "I17",
+        "I18",
+        "I19",
+        "I20",
+        "I21",
+        "I22",
+        "I23",
+        "I24",
+        "I25",
+        "I26",
+        "I27",
+        "I28",
+        "I29",
+        "I30",
+        "I31",
+        "I32",
+        "I33",
+        "I34",
+        "I35",
+        "I36",
+        "I37",
+        "I38",
+        "I39",
+        "I40",
+        "I41",
+        "I42",
+        "I43",
+        "I44",
+        "I45",
+        "I46",
+        "I47",
+        "I48",
+        "I49",
+        "I50",
+        "I51",
+        "I52",
+        "I53",
+        "I54",
+        "I55",
+        "I56",
+        "I57",
+        "I58",
+        "I59",
+        "I60",
+        "I61",
+        "I62",
+        "I63",
+        "I64",
+        "I65",
+        "I66",
+        "I67",
+        "I68",
+        "I69",
+        "I70",
+        "I71",
+        "I72",
+        "I73",
+        "I74",
+        "I75"
+      ],
+      "errors": [],
+      "complete": true,
+      "reference_beats": 175868,
+      "detection_precision": 0.9911479787506037,
+      "detection_recall": 0.991920076420952,
+      "detection_f1": 0.9915338772795866,
+      "reference_accuracy": 0.6537630495598972,
+      "macro_f1": 0.4263233418286358,
+      "classification": {
+        "N": {
+          "precision": 0.9972750104220683,
+          "recall": 0.6382323850178298,
+          "f1-score": 0.7783434183116754,
+          "support": 153676.0
+        },
+        "S": {
+          "precision": 0.04288581126279018,
+          "recall": 0.8831632653061224,
+          "f1-score": 0.0817994943647662,
+          "support": 1960.0
+        },
+        "V": {
+          "precision": 0.9359069998756683,
+          "recall": 0.7522610303302854,
+          "f1-score": 0.8340951272888446,
+          "support": 20013.0
+        },
+        "F": {
+          "precision": 0.005589743589743589,
+          "recall": 0.4977168949771689,
+          "f1-score": 0.011055327349257061,
+          "support": 219.0
+        },
+        "micro avg": {
+          "precision": 0.6596518606065475,
+          "recall": 0.6537630495598972,
+          "f1-score": 0.6566942535825866,
+          "support": 175868.0
+        },
+        "macro avg": {
+          "precision": 0.4954143912875676,
+          "recall": 0.6928433939078515,
+          "f1-score": 0.4263233418286358,
+          "support": 175868.0
+        },
+        "weighted avg": {
+          "precision": 0.9784203017834668,
+          "recall": 0.6537630495598972,
+          "f1-score": 0.7759694603938244,
+          "support": 175868.0
+        }
+      },
+      "note": "Unmatched predictions counted in detection FP, not classification; missed references count as errors. Records not patients. No clinical validation."
+    }
+  }
+}

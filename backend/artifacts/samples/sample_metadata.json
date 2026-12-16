@@ -1,0 +1,35 @@
+[
+    {
+        "filename": "ecg_record_103.csv",
+        "record_id": "103",
+        "sampling_frequency": 360,
+        "lead": "MLII",
+        "amplitude_unit": "mV",
+        "duration_seconds": 60.0,
+        "source": "MIT-BIH Arrhythmia Database",
+        "source_url": "https://physionet.org/content/mitdb/1.0.0/",
+        "independent_test_record": true
+    },
+    {
+        "filename": "ecg_record_106.csv",
+        "record_id": "106",
+        "sampling_frequency": 360,
+        "lead": "MLII",
+        "amplitude_unit": "mV",
+        "duration_seconds": 60.0,
+        "source": "MIT-BIH Arrhythmia Database",
+        "source_url": "https://physionet.org/content/mitdb/1.0.0/",
+        "independent_test_record": true
+    },
+    {
+        "filename": "ecg_record_228.csv",
+        "record_id": "228",
+        "sampling_frequency": 360,
+        "lead": "MLII",
+        "amplitude_unit": "mV",
+        "duration_seconds": 60.0,
+        "source": "MIT-BIH Arrhythmia Database",
+        "source_url": "https://physionet.org/content/mitdb/1.0.0/",
+        "independent_test_record": true
+    }
+]

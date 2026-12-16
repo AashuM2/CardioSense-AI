@@ -1,0 +1,3 @@
+# CardioSense AI — final research presentation package
+
+Stop any older instance with Control+C. On macOS, open Terminal in this extracted folder and run `bash Start.command`. This installs dependencies, starts the local API, builds the frontend and opens the production UI. Use `bash Check.command` for the updated dependency audit and backend regression report. Do not use force audit fixes. See RELEASE_NOTES.md and README_V2.md for scope and limitations (the latter describes the earlier V2 baseline). Verified prior INCART evaluation and build logs are in backend/artifacts/validation. No clinical use. Image/PDF digitization is experimental and requires manual calibration; independent real-image validation is outstanding.

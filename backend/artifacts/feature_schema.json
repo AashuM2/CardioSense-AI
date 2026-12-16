@@ -1,0 +1,47 @@
+{
+    "project_name": "CardioSense AI",
+    "model_name": "Optimized Logistic Regression",
+    "number_of_features": 17,
+    "feature_order": [
+        "Mean",
+        "Median",
+        "Std",
+        "Minimum",
+        "Range",
+        "Skewness",
+        "Kurtosis",
+        "R_Amplitude",
+        "Absolute_Mean",
+        "Waveform_Length",
+        "Maximum_Slope",
+        "Previous_RR",
+        "Next_RR",
+        "Local_RR",
+        "RR_Ratio",
+        "Heart_Rate",
+        "RR_Difference"
+    ],
+    "feature_dtype": "float64",
+    "sampling_frequency": 360,
+    "signal_lead": "MLII",
+    "class_mapping": {
+        "0": "N",
+        "1": "S",
+        "2": "V",
+        "3": "F"
+    },
+    "class_descriptions": {
+        "N": "Normal and Bundle Branch Block",
+        "S": "Supraventricular Ectopic",
+        "V": "Ventricular Ectopic",
+        "F": "Fusion"
+    },
+    "probability_order": [
+        0,
+        1,
+        2,
+        3
+    ],
+    "analysis_mode": "Offline",
+    "clinical_use": false
+}

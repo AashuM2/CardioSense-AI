@@ -1,0 +1,4 @@
+File,Duration_Seconds,Detected_Beats,Classified_Beats,N,S,V,F,Processing_Time_Seconds,Status
+ecg_record_103.csv,60.0,70,68,68,0,0,0,0.1578,PASS
+ecg_record_106.csv,60.0,67,65,65,0,0,0,0.1374,PASS
+ecg_record_228.csv,60.0,75,73,28,31,14,0,0.1554,PASS

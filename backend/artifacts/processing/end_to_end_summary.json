@@ -1,0 +1,29 @@
+{
+    "test_records": [
+        "103",
+        "106",
+        "108",
+        "114",
+        "116",
+        "122",
+        "221",
+        "222",
+        "228",
+        "234"
+    ],
+    "test_patient_groups": 10,
+    "patient_overlap": 0,
+    "reference_heartbeats": 22357,
+    "correct_classifications": 19158,
+    "detection_sensitivity": 0.9940510801985956,
+    "detection_precision": 0.992320057153063,
+    "detection_f1": 0.9931848144258486,
+    "reference_correct_classification_fraction": 0.8569128237241133,
+    "macro_f1": 0.5129502962396706,
+    "balanced_accuracy": 0.6476665229642049,
+    "missed_reference_heartbeats": 133,
+    "skipped_reference_heartbeats": 20,
+    "unmatched_classified_detections": 172,
+    "evaluation_time_seconds": 30.555616192999878,
+    "clinical_use": false
+}

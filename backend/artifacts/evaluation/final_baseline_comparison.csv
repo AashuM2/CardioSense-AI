@@ -1,0 +1,3 @@
+Model,Accuracy,Macro_F1,Balanced_Accuracy
+Majority Class Baseline,0.9221311475409836,0.23987206823027718,0.25
+Optimized Logistic Regression,0.862817510358494,0.5188520711099907,0.6505099180879163

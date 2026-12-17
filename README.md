@@ -94,4 +94,4 @@ See the [confusion matrix](backend/artifacts/evaluation/final_confusion_matrix.p
 
 ## Credits
 
-Academic project at Madhav Institute of Technology and Science, Gwalior. Repository maintainer: Aashu Singh Mevliya. Team credits are pending confirmation. See [data sources](datasets/README.md) and [research references](research/README.md).
+Academic project at Madhav Institute of Technology and Science, Gwalior. Repository maintainer: Aashu Singh Mevliya. See [data sources](datasets/README.md) and [research references](research/README.md).
